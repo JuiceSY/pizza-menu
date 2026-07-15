@@ -1,70 +1,27 @@
-# Getting Started with Create React App
+# Fast React Pizza Co. 🍕
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Architectural Focus:** This project was built specifically to master the absolute core fundamentals of React: **Functions, Objects, and Props**. Instead of hardcoding the HTML/JSX, the application relies on an array of JavaScript *objects* containing the menu data. This data is mapped and passed down as *props* to reusable *functional components*, demonstrating how to build scalable, data-driven user interfaces.
 
-## Available Scripts
+## 🚀 Features
+* **Data-Driven UI:** The entire menu is dynamically rendered by mapping over an array of data objects, making it incredibly easy to add or remove items without touching the core UI code.
+* **Component Reusability:** Uses modular functional components (like a reusable `<Pizza />` component) that accept specific props to display unique images, titles, ingredients, and prices.
+* **Conditional Rendering:** Intelligently checks the passed-down props to see if a pizza is available. If it is unavailable, the component automatically applies a grayscale CSS class to the image and swaps the numerical price for a "SOLD OUT" badge.
+* **Dynamic Time Logic:** Uses JavaScript functions to calculate the user's current local time against the restaurant's opening and closing hours, automatically updating the footer message and conditionally rendering the "Order" button.
 
-In the project directory, you can run:
+## 🛠️ Built With
+* React (Functional Components)
+* JavaScript (ES6+ Objects, Array Methods, and Destructuring)
+* Vanilla CSS
 
-### `npm start`
+## 💻 Visual Walk-through
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<p align="center">
+<b>The Dynamic Menu:</b> <br/>
+The main interface displaying the company header and the generated grid of pizza components, all populated by passing object data down as props.<br/>
+<img src="assets/pizza_1.png" height="80%" width="80%" alt="Fast React Pizza Menu Top"/>
+<br />
+<br />
+<b>Conditional Rendering in Action:</b> <br/>
+Scrolling down reveals the "Pizza Salamino", which demonstrates conditional UI by greying out the image and displaying "SOLD OUT" based on its specific object properties. It also shows the dynamic footer logic.<br/>
+<img src="assets/pizza_2.png" height="80%" width="80%" alt="Fast React Pizza Menu Bottom"/>
+</p>
